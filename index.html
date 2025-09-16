@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Whack-a-Mole Game</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🎯 Whack-a-Mole</h1>
+
+    <div class="controls">
+      <label for="difficulty">Difficulty: </label>
+      <select id="difficulty">
+        <option value="easy">Easy</option>
+        <option value="medium">Medium</option>
+        <option value="hard">Hard</option>
+      </select>
+      <button id="start-button" class="start-button">Start Game</button>
+    </div>
+
+    <div class="score-board" id="score-board">Score: 0</div>
+    <div class="high-score-board" id="high-score-board">High Score: 0</div>
+    <div class="timer" id="timer">Time: 10s</div>
+    <div class="message" id="message"></div>
+    <div class="game-board" id="game-board"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
