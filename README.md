@@ -6,7 +6,7 @@ Hit the mole before it disappears, beat your high score, and test your reflexes!
 ---
 
 ## 🚀 Live Demo
-Play it here: [Whack-a-Mole Game](https://sheetal-unhale.github.io/whack-a-mole/)
+Play it here: [Whack-a-Mole Game](https://sheetal-unhale.github.io/Whack-a-mole/)
 
 ---
 
